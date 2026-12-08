@@ -249,6 +249,8 @@ nav.lang button.active {
   text-decoration: none;
 }
 
+.note { margin-top: 20px; }
+
 .mail {
   display: inline-block;
   margin-top: 4px;
